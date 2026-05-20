@@ -19,3 +19,4 @@
 * [SRLabs-xcavate-baseline_assurance-2025.pdf](./SRLabs-xcavate-baseline_assurance-2025.pdf)
 * [SRLabs-neuroweb-foreign_assets_audit-2025.pdf](./SRLabs-neuroweb-foreign_assets_audit-2025.pdf)
 * [SRLabs-frontier-baseline_assurance_audit-2025.pdf](./SRLabs-frontier-baseline_assurance_audit-2025.pdf)
+* [SRL-Polytope-Solidity-MMR_audit-v1.2.pdf](./SRL-Polytope-Solidity-MMR_audit-v1.2.pdf)
